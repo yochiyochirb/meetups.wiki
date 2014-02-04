@@ -29,6 +29,7 @@ git clone <リポジトリのURL>
 以上で Enter を押して実行すると、経過のメッセージが数行表示された後に clone が完了します。
 
 下の画面のようになっていたら成功です。
+
 ![gitclone_done](https://f.cloud.github.com/assets/1979779/2074488/dc850f74-8d7a-11e3-94b6-fd831304a8a9.png)
 
 ---
@@ -49,7 +50,7 @@ HTTPS というプロトコルは普通のインターネット環境であれ�
 
 ---
 
-## 5. clone できたことを確認してみる
+## 4. clone できたことを確認してみる
 ここまで出来たら、確認のために、clone してきたリポジトリに移動して(`cd`)、中身がどうなっているか表示（`ls`）してみましょう。
 
 ![lsla](https://f.cloud.github.com/assets/1979779/2074490/e8a4d172-8d7a-11e3-8c1c-a79c67c1cea8.png)
