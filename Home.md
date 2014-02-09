@@ -16,5 +16,5 @@
 
 4. [プルリクエスト(Pull request)を送る]()
 
-# Rules of よちよち.rb
+# Rules of Yochiyochi.rb
 * [Issue の運用方針](https://github.com/yochiyochirb/meetups/wiki/issues-policy)
