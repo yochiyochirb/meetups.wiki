@@ -1,14 +1,17 @@
-# いろいろな操作マニュアル 
+# いろいろな操作マニュアル
 ## Github の使い方
-1. [リモートリポジトリを clone する](https://github.com/yochiyochirb/meetups/wiki/How-to-clone-a-repository)
+1. [リモートリポジトリを clone する]([[How-to-clone-a-repository]])
  * `git clone`
 
-2. [作業ブランチをつくってファイルを追加する]()
- * `git add`
- * `git diff`
- * `git commit`
+2. [作業ブランチをつくる]([[create-and-checkout-branch]])
+ * `git status`
+ * `git branch`
+ * `git pull`
+ * `git checkout`
 
 3. [追加したファイルをアップロードする]()
+ * `git add`
+ * `git commit`
  * `git push`
 
 4. [プルリクエスト(Pull request)を送る]()
