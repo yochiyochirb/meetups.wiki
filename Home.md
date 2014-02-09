@@ -1,5 +1,5 @@
-# いろいろな操作マニュアル
-## Github の使い方
+# Manuals
+## How to use Github
 1. [リモートリポジトリを clone する](https://github.com/yochiyochirb/meetups/wiki/How-to-clone-a-repository)
  * `git clone`
 
@@ -16,5 +16,5 @@
 
 4. [プルリクエスト(Pull request)を送る]()
 
-# よちよち.rb の約束ごと
+# Rules of よちよち.rb
 * [Issue の運用方針](https://github.com/yochiyochirb/meetups/wiki/issues-policy)
