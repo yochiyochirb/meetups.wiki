@@ -95,3 +95,9 @@ Git はリモートリポジトリを上記のように clone した時点から
 ![aftercommit](https://f.cloud.github.com/assets/1979779/2177482/defa9e3a-961d-11e3-8355-faf77dbea5d3.png)
 
 このように、"Your recently pushed branches" の表示(赤い四角で囲った部分)が出ていたら、成功です!
+
+※ この "Your recently pushed branches" の表示は、ある程度時間が経つと消えてしまうようです。
+
+その場合は、ブランチ一覧のプルダウンを押して 今回 push したブランチ名が一覧に入っていることを確認してください。
+
+
