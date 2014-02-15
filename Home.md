@@ -9,7 +9,7 @@
  * `git pull`
  * `git checkout`
 
-3. [追加したファイルをアップロードする](https://github.com/yochiyochirb/meetups/wiki/Add,-commit,-and-push)
+3. [追加したファイルをアップロードする](https://github.com/yochiyochirb/meetups/wiki/add-commit-and-push)
  * `git add`
  * `git commit`
  * `git push`
