@@ -14,7 +14,9 @@
  * `git commit`
  * `git push`
 
-4. [プルリクエスト(Pull request)を送る]()
+4. [プルリクエスト(Pull request)を送る](https://github.com/yochiyochirb/meetups/wiki/send-pull-request)
+
+5. [プルリクエスト(Pull request)をマージする](https://github.com/yochiyochirb/meetups/wiki/merge-pull-request)
 
 # Rules of Yochiyochi.rb
 * [Issue の運用方針](https://github.com/yochiyochirb/meetups/wiki/issues-policy)
