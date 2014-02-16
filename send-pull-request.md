@@ -77,5 +77,7 @@ PR を作成します。PR には、**タイトル**と**コメント**をつけ
 
 さあ、マージまであと少しです。
 
+[次の手順のページへ→](https://github.com/yochiyochirb/meetups/wiki/merge-pull-request)
 
 
+[←前の手順のページへ](https://github.com/yochiyochirb/meetups/wiki/add-commit-and-push)

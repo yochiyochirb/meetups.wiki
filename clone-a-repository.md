@@ -62,3 +62,5 @@ HTTPS というプロトコルは普通のインターネット環境であれ�
 リモートリポジトリへ push しない限り、ここでどれだけ変更してもリモートリポジトリへ影響は出ません。
 
 思う存分いじり倒してみましょう。
+
+[次の手順のページへ](https://github.com/yochiyochirb/meetups/wiki/create-and-checkout-branch)

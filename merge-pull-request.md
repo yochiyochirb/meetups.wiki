@@ -33,3 +33,5 @@
 おめでとうございます!! これで、あなたは見事に master の歴史に名を残せたのです。
 
 長らくの作業、お疲れ様でした!
+
+[←前の手順のページへ](https://github.com/yochiyochirb/meetups/wiki/send-pull-request)
