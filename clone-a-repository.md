@@ -63,4 +63,6 @@ HTTPS というプロトコルは普通のインターネット環境であれ�
 
 思う存分いじり倒してみましょう。
 
-[次の手順のページへ](https://github.com/yochiyochirb/meetups/wiki/create-and-checkout-branch)
+[次の手順のページへ→](https://github.com/yochiyochirb/meetups/wiki/create-and-checkout-branch)
+
+[←wiki Homeへ](https://github.com/yochiyochirb/meetups/wiki)
