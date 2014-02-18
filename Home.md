@@ -18,5 +18,8 @@
 
 5. [プルリクエスト(Pull request)をマージする](https://github.com/yochiyochirb/meetups/wiki/merge-pull-request)
 
+## Git & Github FAQ
+* [`git fetch` と `git pull` はどう違う?](difference-between-fetch-and-pull)
+
 # Rules of Yochiyochi.rb
 * [Issue の運用方針](https://github.com/yochiyochirb/meetups/wiki/issues-policy)
