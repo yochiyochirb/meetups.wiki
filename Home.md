@@ -23,3 +23,4 @@
 
 # Rules of Yochiyochi.rb
 * [Issue の運用方針](https://github.com/yochiyochirb/meetups/wiki/issues-policy)
+* [プルリクエストをマージするためには](https://github.com/yochiyochirb/meetups/wiki/to-merge-branch)
