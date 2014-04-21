@@ -84,6 +84,8 @@ PR を作成します。PR には、**タイトル**と**コメント**をつけ
 
 これによって Markdown の記述ミスを指摘してもらえたり、メンバーどうしのコミュニケーションがはかどったりといいことづくめなので、ぜひご協力をお願いします。
 
+![lgtms](https://cloud.githubusercontent.com/assets/1979779/2753259/0de8d64c-c92e-11e3-85a6-c5f1c9a28934.png)
+
 [次の手順のページへ→](https://github.com/yochiyochirb/meetups/wiki/merge-pull-request)
 
 [←前の手順のページへ](https://github.com/yochiyochirb/meetups/wiki/add-commit-and-push)
