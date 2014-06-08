@@ -1,3 +1,6 @@
+# Events
+* [Web を支える技術 読書会](https://github.com/yochiyochirb/meetups/wiki/reading-webtechbook)
+
 # Manuals
 ## How to use Github
 1. [リモートリポジトリを clone する](https://github.com/yochiyochirb/meetups/wiki/clone-a-repository)
