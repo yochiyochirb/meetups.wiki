@@ -14,7 +14,7 @@ git branch
 
 以下の例では 全部で4つのブランチが存在している状態であることが確認できますが、特にブランチを作ったりしていなければ`master`だけが表示されます。
 
-![gitbranch](https://f.cloud.github.com/assets/1979779/2119660/094cc91a-917d-11e3-8388-239fe3835cc5.png)
+![create1](https://cloud.githubusercontent.com/assets/1979779/3762238/ab4fbd5a-1894-11e4-9346-064e068130aa.png)
 
 左側にアスタリスク(*)がついているのが、現在使用しているブランチ名です。
 
@@ -28,7 +28,7 @@ git pull --rebase
 ```
 リモートリポジトリに更新があった場合はそれがダウンロードされ ローカルリポジトリに反映されます。更新がない場合は`Current branch <ブランチ名> is up to date.`と表示されます。
 
-![gitpullrebase](https://f.cloud.github.com/assets/1979779/2119834/50bcc870-918e-11e3-9788-9afaab8aafcd.png)
+![create2](https://cloud.githubusercontent.com/assets/1979779/3762234/aaf6521a-1894-11e4-80b1-d8adc3507032.png)
 
 
 ※ `rebase`は Git の動きを理解するためにとても重要な機能だと思いますが、「よちよち.rbで Pull requestを送るために必ず仕組みを理解していなければならない」というものではないため、この場での説明は割愛します。
@@ -49,13 +49,13 @@ git branch <ブランチ名>
 
 ここでは、のっち という人のプロフィールが書かれたファイルを新規追加するので、`add-profile-about-nocchi`としました。
 
-![gitbranchnoccni](https://f.cloud.github.com/assets/1979779/2119835/5471df3c-918e-11e3-8d64-92bc068cb804.png)
+![create3](https://cloud.githubusercontent.com/assets/1979779/3762237/ab4af0c2-1894-11e4-829f-9b1aecd144bb.png)
 
 正常に処理が行われると、特にメッセージなどは出ないまま終了します。
 
 確認のために、1.で使用した`git branch`を実行してみると、
 
-![gitbranch2](https://f.cloud.github.com/assets/1979779/2119898/e818019a-9192-11e3-899b-8566e6c2d2c7.png)
+![create4](https://cloud.githubusercontent.com/assets/1979779/3762236/ab49f64a-1894-11e4-946e-9ec7490904df.png)
 
 やった-!! ちゃんとブランチが作成できたことがわかります(赤い四角で囲われた部分)。
 
@@ -71,7 +71,7 @@ git checkout <使用するブランチ名>
 
 以下では、先ほど作った`add-profile-about-nocchi`ブランチに切り替えています。
 
-![gitcheckout](https://f.cloud.github.com/assets/1979779/2119836/5a9a5cea-918e-11e3-9164-2f7976c44ae9.png)
+![create5](https://cloud.githubusercontent.com/assets/1979779/3762235/ab207d6a-1894-11e4-8156-dc3ac220e66a.png)
 
 正常に切り替えられたので、`Switched to branch 'add-profile-about-nocchi'` というメッセージが表示されました。
 
