@@ -10,7 +10,8 @@
 
 # やってみよう
 ## 1. リポジトリの URL をコピーして持ってくる
-![github_top](https://f.cloud.github.com/assets/1979779/2074482/c338cbb4-8d7a-11e3-8824-f4ec64e2d232.png)
+![clone-a-repository1](https://cloud.githubusercontent.com/assets/1979779/3762036/5c7f415c-1892-11e4-9375-d95f93495c91.png)
+
 
 ブラウザで、 clone したいリポジトリのトップ画面へアクセスします。
 画面右下（画像内の赤い丸印の部分）に、clone する際に使う そのリポジトリの URL が記載されているので、コピーします。
@@ -31,13 +32,13 @@ git clone <リポジトリのURL>
 
 つまり、yochiyochirb の meetups リポジトリ（HTTPS を使って通信する場合）であれば、以下のように入力することになるはずです。
 
-![gitclone](https://f.cloud.github.com/assets/1979779/2074484/d06d5c50-8d7a-11e3-93e8-1d8215a1e501.png)
+![clone-a-repository2](https://cloud.githubusercontent.com/assets/1979779/3762035/5c799ef0-1892-11e4-9f68-6fbaa8d5d3f5.png)
 
 以上で Enter を押して実行すると、経過のメッセージが数行表示された後に clone が完了します。
 
 下の画面のようになっていたら成功です。
 
-![gitclone_done](https://f.cloud.github.com/assets/1979779/2074488/dc850f74-8d7a-11e3-94b6-fd831304a8a9.png)
+![clone-a-repository3](https://cloud.githubusercontent.com/assets/1979779/3762034/5c5062f6-1892-11e4-8a43-635f6c13e4d3.png)
 
 ### 補足：プロトコルと URL について
 ちょっと細かい話になるので ここは飛ばしていただいても大丈夫です。
@@ -57,8 +58,7 @@ HTTPS というプロトコルは普通のインターネット環境であれ�
 ## 4. clone できたことを確認してみる
 ここまで出来たら、確認のために、clone してきたリポジトリに移動して(`cd`)、中身がどうなっているか表示（`ls`）してみましょう。
 
-![lsla](https://f.cloud.github.com/assets/1979779/2074490/e8a4d172-8d7a-11e3-8c1c-a79c67c1cea8.png)
-
+![clone-a-repository4](https://cloud.githubusercontent.com/assets/1979779/3762033/5c25999a-1892-11e4-8dba-a80e24d92c1f.png)
 リモートリポジトリのトップ画面で見た状態と同じであれば、成功しています。
 
 おめでとうございます! これで作業の準備が整いました。
