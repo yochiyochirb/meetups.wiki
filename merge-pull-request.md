@@ -7,28 +7,28 @@
 
 ブランチの内容が マージできる状態にまでブラッシュアップできたら、PR のトップ画面右下にある 'Merge pull request' ボタン(赤い矢印で示した部分)を押します。
 
-![merge](https://f.cloud.github.com/assets/1979779/2178060/fa6bbad2-9654-11e3-8720-e5c60bd6cd53.png)
+![merge1](https://cloud.githubusercontent.com/assets/1979779/3764445/4906734c-18b1-11e4-9da4-786518a50972.png)
 
 すると PR をマージするためのコメント欄(赤い四角で囲った部分)が開かれます。(これを押しただけではまだ PR はマージされませんのでご安心ください。)
 
-![comment](https://f.cloud.github.com/assets/1979779/2178147/84a7e6c6-965a-11e3-8739-71d56ed260e1.png)
+![merge2](https://cloud.githubusercontent.com/assets/1979779/3764447/490c9eca-18b1-11e4-965d-597791b2f3ab.png)
 
 出てきたコメント欄には、デフォルトでは PR のタイトルがそのまま入力されています。よちよち.rb においては、特に必要がなければ、この欄は変更しなくても問題ありません。
 
 ## 2. マージする
 'Confirm merge' ボタン(赤い矢印で示した部分)を押して、マージしましょう。
 
-![confirm](https://f.cloud.github.com/assets/1979779/2178085/26762f9e-9656-11e3-8aeb-51033b76d08d.png)
+![merge3](https://cloud.githubusercontent.com/assets/1979779/3764446/490a1132-18b1-11e4-97d0-dabcbe9f9b6a.png)
 
 正常にマージが完了すると、PR は自動的に close されます。
 
 リモートブランチは ふつうは再利用するようなものではないので、PR の close 後に出てくる 'Delete branch' ボタン(赤い矢印で示した部分)を押して、ただちに削除してしまいましょう。
 
-![closed](https://f.cloud.github.com/assets/1979779/2178120/8ed9b950-9658-11e3-8a96-3db664d6a8b2.png)
+![merge4](https://cloud.githubusercontent.com/assets/1979779/3764449/491ab2da-18b1-11e4-91fd-24c269c01bc2.png)
 
 以下のとおり、無事にリモートブランチが削除できました。
 
-![deleted](https://f.cloud.github.com/assets/1979779/2178121/8fd19f80-9658-11e3-8f17-417b33430e12.png)
+![merge5](https://cloud.githubusercontent.com/assets/1979779/3764448/490faa0c-18b1-11e4-9741-93e94260ebca.png)
 
 おめでとうございます!! これで、あなたは見事に master の歴史に名を残せたのです。
 
