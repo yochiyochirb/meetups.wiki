@@ -17,7 +17,7 @@ Pull request(以下、PR と書きます) は主に複数人で開発をして�
 ## 1. 'Compare & pull request' ボタンを押す
 新しく作ったブランチを push したばかりの状態でブラウザから Github のリモートリポジトリのトップ画面へ行くと、"Your recently pushed branches" という表示が出ています(赤い四角で囲った部分)。
 
-![aftercommit](https://f.cloud.github.com/assets/1979779/2177482/defa9e3a-961d-11e3-8355-faf77dbea5d3.png)
+![send1](https://cloud.githubusercontent.com/assets/1979779/3763841/e00b7c82-18a8-11e4-8e96-a44ac0b15e25.png)
 
 この右端にある "Compare & pull request" ボタンを押すことで、PR を作成する画面が開かれます。(これを押しただけではまだ PR は送信されませんのでご安心ください。)
 
@@ -25,17 +25,17 @@ Pull request(以下、PR と書きます) は主に複数人で開発をして�
 
 その場合は、ブランチ一覧のプルダウンから PR を送るのに使いたいブランチ(すなわち、今まで変更を加えてきたブランチ)を選び、選択したブランチが表示されている状態にして、
 
-![select_branch](https://f.cloud.github.com/assets/1979779/2177607/f5d218aa-962b-11e3-95c1-5c84eb421601.png)
+![send2](https://cloud.githubusercontent.com/assets/1979779/3763840/dfde7eda-18a8-11e4-8946-f16c97810bdb.png)
 
 左側の緑色のボタン(矢印の部分)を押します。
 
-![compare](https://f.cloud.github.com/assets/1979779/2177608/f779beb0-962b-11e3-9feb-4b9929dbfee8.png)
+![send3](https://cloud.githubusercontent.com/assets/1979779/3763844/e2cbf9c4-18a8-11e4-985c-eb30de06e952.png)
 
 すると、そのブランチと マージ先となるブランチ(デフォルトでは master になっていますのでそのままで OK) との間の差分を表示してくれます。
 
 今回はここでは何も変更せず、'Create pull request' ボタンを押します。
 
-![createpr](https://f.cloud.github.com/assets/1979779/2177609/fb82144e-962b-11e3-8851-d4a007cba857.png)
+![send4](https://cloud.githubusercontent.com/assets/1979779/3763843/e2adf802-18a8-11e4-9850-ff2791764ab6.png)
 
 これで、PR を作成する画面が開かれます。
 
@@ -43,7 +43,7 @@ Pull request(以下、PR と書きます) は主に複数人で開発をして�
 
 PR を作成します。PR には、**タイトル**と**コメント**をつけることができます。
 
-![pr](https://f.cloud.github.com/assets/1979779/2177808/5b2b33bc-963b-11e3-89fe-88d89fe406b3.png)
+![send5](https://cloud.githubusercontent.com/assets/1979779/3763845/e329c662-18a8-11e4-81f8-3585c0e9d330.png)
 
 ### タイトル
 デフォルトでは、タイトル欄にはブランチ名がそのまま入力されています。
@@ -55,15 +55,13 @@ PR を作成します。PR には、**タイトル**と**コメント**をつけ
 
 タイトルもコメントも、「見ず知らずの人に、この PR でやりたいことを1から説明する」ような状況を意識してつけるといいと思います。
 
-![pr_edit](https://f.cloud.github.com/assets/1979779/2177814/158896cc-963d-11e3-8b1d-5883b5047a4e.png)
-
-…今回はかなりアッサリとしています。
+![send6](https://cloud.githubusercontent.com/assets/1979779/3763846/e33172ae-18a8-11e4-9551-98df7912161f.png)
 
 すべて準備完了になったら、いよいよ送信です。右下の "Send pull request" ボタンを押しましょう。
 
 送信完了すると、今作った PR のトップ画面が開いた状態になります。
 
-![pr_new](https://f.cloud.github.com/assets/1979779/2177823/e47a2e0a-963d-11e3-80ec-abc28bc8aca5.png)
+![send7](https://cloud.githubusercontent.com/assets/1979779/3763842/e29fd132-18a8-11e4-8aa1-29a067021ae3.png)
 
 ## 3. マージできる状態になるまで修正する
 
