@@ -17,18 +17,18 @@
 ではまず、自己紹介ファイルを新規作成しましょう。
 ここでは`nocchi.md`という空のファイルを作りました。
 
-![touch](https://f.cloud.github.com/assets/1979779/2173058/ecee3fb0-959b-11e3-9a5b-b010aceadb39.png)
+![add1](https://cloud.githubusercontent.com/assets/1979779/3762364/1d6cce22-1896-11e4-918c-93dd6cca8c42.png)
 
 それをエディタで開いて、内容を記入しましょう。もちろん保存もお忘れなく。
 
-![nocchi](https://f.cloud.github.com/assets/1979779/2177265/f0f5bfa6-9605-11e3-88a6-6bd9775113f0.png)
+![add2](https://cloud.githubusercontent.com/assets/1979779/3762359/1bbb2a06-1896-11e4-8261-6fc56960b8cd.png)
 
 ## 2. 追跡を開始する
 新しく作ったファイルは、まだ Git に追跡対象として見なされていないため、いくら変更をしてもその履歴は追えないままです。
 
 [作業ブランチをつくる | yochiyochirb/meetups Wiki](https://github.com/yochiyochirb/meetups/wiki/create-and-checkout-branch) で学んだ `git status` コマンドで、リポジトリ内の現在の状態を確認してもわかるとおり、
 
-![gitstatus](https://f.cloud.github.com/assets/1979779/2177274/589cb744-9607-11e3-8323-3c1033dcab10.png)
+![add3](https://cloud.githubusercontent.com/assets/1979779/3762362/1c0c7eec-1896-11e4-924f-52a69113d45f.png)
 
 "untracked files", 追跡されていないファイル として表示されています。
 
@@ -38,11 +38,11 @@
 git add <追跡開始したい箇所を含むファイル名 or ディレクトリ名>
 ```
 
-![gitadd](https://f.cloud.github.com/assets/1979779/2177280/a8b10348-9607-11e3-9eea-950baa07085b.png)
+![add4](https://cloud.githubusercontent.com/assets/1979779/3762363/1c13d64c-1896-11e4-87bc-3f8f478ba945.png)
 
 ここで `git status` を実行してみると
 
-![aftergitadd](https://f.cloud.github.com/assets/1979779/2177285/e405d98c-9607-11e3-81ca-05d7ce90cc32.png)
+![add5](https://cloud.githubusercontent.com/assets/1979779/3762361/1c0c2ce4-1896-11e4-84f8-42e936d26cef.png)
 
 "new file", 新しく追跡開始するファイル として登録されました。
 
@@ -70,7 +70,7 @@ git commit -m '<コミットメッセージ>'
 
 `git commit`に`-m` オプションを指定すると、わざわざエディタを起動させずにワンライナーでコミットメッセージを入力できて便利なので、ここではその方法をとりました。
 
-![commit](https://f.cloud.github.com/assets/1979779/2177303/cc8e9c6a-9609-11e3-830d-51576bb88186.png)
+![add6](https://cloud.githubusercontent.com/assets/1979779/3762360/1be9ad2c-1896-11e4-8fb4-3f304dda2ba9.png)
 
 **コミットメッセージ** は、`git log`コマンドで履歴を見る際などに表示されます。「そのコミットでは結果としてどんなことを実現したか」がわかる簡潔なコメントを書くのがよいでしょう。
 
@@ -104,14 +104,14 @@ Git はリモートリポジトリを上記のように clone した時点から
 
 `アップロードしたいブランチ名` はすなわち 今まで使ってきたブランチのことですので、ここでは`add-profile-about-nocchi`としています。
 
-![push](https://f.cloud.github.com/assets/1979779/2177460/7990d458-961b-11e3-923e-306dade46d0a.png)
+![add9](https://cloud.githubusercontent.com/assets/1979779/3762366/209f6e06-1896-11e4-8005-4b275d05bea9.png)
 
 実行すると、数行の経過メッセージが表示されたのちに完了します。
 
 確認のために、ブラウザから Github のリモートリポジトリのトップページにアクセスしてみましょう。
 
 
-![aftercommit](https://f.cloud.github.com/assets/1979779/2177482/defa9e3a-961d-11e3-8355-faf77dbea5d3.png)
+![add10](https://cloud.githubusercontent.com/assets/1979779/3762365/209bf8de-1896-11e4-94c6-bac9ddef6101.png)
 
 このように、"Your recently pushed branches" の表示(赤い四角で囲った部分)が出ていたら、成功です!
 
