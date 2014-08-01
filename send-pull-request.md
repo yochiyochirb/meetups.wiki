@@ -75,6 +75,8 @@ PR を作成します。PR には、**タイトル**と**コメント**をつけ
 
 あなたが「もうこれで思い残すことはない！」と思える状態にまでコードをブラッシュアップし終わり、且つ、他のメンバーさん 2名以上から LGTM をもらえるまで、このサイクルを繰り返していきます。
 
+参考：[ブランチをマージするには](https://github.com/yochiyochirb/meetups/wiki/to-merge-branch)
+
 さあ、マージまであと少しです。
 
 [次の手順のページへ→](https://github.com/yochiyochirb/meetups/wiki/merge-pull-request)
