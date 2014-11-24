@@ -1,6 +1,7 @@
 # Events
 * [Web を支える技術 読書会](https://github.com/yochiyochirb/meetups/wiki/reading-webtechbook)
 * [Advent calendar](https://github.com/yochiyochirb/meetups/wiki/advent-calendar)
+* [LT](https://github.com/yochiyochirb/meetups/wiki/what-lightning-talk-is)
 
 # Manuals
 ## How to use Github
