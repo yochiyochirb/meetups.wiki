@@ -3,6 +3,9 @@
 * [Advent calendar](https://github.com/yochiyochirb/meetups/wiki/advent-calendar)
 * [LT](https://github.com/yochiyochirb/meetups/wiki/what-lightning-talk-is)
 
+# Idobata
+[Idobata rooms](https://github.com/yochiyochirb/meetups/wiki/idobata-rooms)
+
 # Manuals
 ## How to use Github
 1. [リモートリポジトリを clone する](https://github.com/yochiyochirb/meetups/wiki/clone-a-repository)
