@@ -29,8 +29,6 @@ git pull origin master
 
 リモートリポジトリの `master` ブランチに更新があった場合はそれがダウンロードされ ローカルリポジトリに反映されます。更新がない場合は`Current branch <ブランチ名> is up to date.`と表示されます。
 
-![create2](https://cloud.githubusercontent.com/assets/1979779/3762234/aaf6521a-1894-11e4-80b1-d8adc3507032.png)
-
 ## 2. 新しいブランチを作る
 ローカルリポジトリを最新の状態にしたところで、作業をするためのブランチを新しく作ります。
 
