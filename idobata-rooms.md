@@ -11,7 +11,7 @@
 ### その他
 - [webtechbook](https://idobata.io/organizations/yochiyochirb/rooms/webtechbook/join_request/ed32c5cd-ae4b-4283-800f-0a47f5ceaf6a) : 「Web を支える技術」読書会用 room (くわしいご案内は [こちら](https://github.com/yochiyochirb/meetups/wiki/reading-webtechbook#about-this-event))
 - [rails3recipebook](https://idobata.io/organizations/yochiyochirb/rooms/rails3recipebook/join_request/51d11c16-2666-4d91-a054-9eca132a6ad5)
-- [RubyKaja](https://idobata.io/organizations/yochiyochirb/rooms/kaja/join_request/2a343ed4-514a-4c69-82ae-0d0e388c2782)
+- [kaja](https://idobata.io/organizations/yochiyochirb/rooms/kaja/join_request/2a343ed4-514a-4c69-82ae-0d0e388c2782)
 
 
 ## おしゃべり・相談ごと
