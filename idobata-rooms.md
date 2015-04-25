@@ -37,4 +37,5 @@
 - [hayaoki](https://idobata.io/organizations/yochiyochirb/rooms/hayaoki/join_request/47b1d3e5-ecc9-47aa-9d74-130fe2b10a3e) : 早起きを習慣にしたいひとたちが集う部屋
 - [camera](https://idobata.io/organizations/yochiyochirb/rooms/camera/join_request/0762178e-1122-4087-9268-d8c8cdc20f50)
 - [music](https://idobata.io/organizations/yochiyochirb/rooms/music/join_request/15089b8f-65fd-429d-8c60-9aa02ad27bec)
-
+- [shiritori（しりとり）](https://idobata.io/organizations/yochiyochirb/rooms/shiritori/join_request/b97b40d9-d54a-4db2-af87-0ead45cc717e)
+- [game](https://idobata.io/organizations/yochiyochirb/rooms/game/join_request/f0f03085-d875-4cda-bba6-acbee4fbd7f7)
