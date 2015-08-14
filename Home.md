@@ -7,6 +7,11 @@
 [Idobata rooms](https://github.com/yochiyochirb/meetups/wiki/idobata-rooms)
 
 # Topics
+
+今までによちよち.rb の中で幾度となく話題になったトピックスを、参照しやすいようにのこしています。
+
+どなたでも自由に編集できますので、追加したい内容がありましたらいつでも書いてください :smiley: 有用な情報を後世にのこしましょう！！
+
 - [よちよチストが選んだ、 Ruby の勉強にオススメな書籍 n 選](https://github.com/yochiyochirb/meetups/wiki/books-to-learn-ruby)
 - [よちよチストが選んだ、 Ruby On Rails の勉強にオススメな書籍 n 選](https://github.com/yochiyochirb/meetups/wiki/books-to-learn-rails)
 
