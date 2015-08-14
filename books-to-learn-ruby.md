@@ -1,4 +1,7 @@
 ## よちよチストが選んだ、 Ruby の勉強にオススメな書籍 n 選
+via https://github.com/yochiyochirb/meetups/issues/1038
+
+文末の `()` 内は推薦者名です。
 
 ### [たのしい Ruby](http://www.amazon.co.jp/dp/4797372273)
 - とっかかりとしてはわかりやすい！慣れて理解していったら、Web 上で情報を見つける、という使いかたができる。
