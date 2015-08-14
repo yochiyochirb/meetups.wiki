@@ -6,6 +6,9 @@
 # Idobata
 [Idobata rooms](https://github.com/yochiyochirb/meetups/wiki/idobata-rooms)
 
+# Topics
+- [よちよチストが選んだ Ruby の勉強にオススメな書籍 n 選](https://github.com/yochiyochirb/meetups/wiki/books-to-learn-ruby)
+
 # Manuals
 ## How to use Github
 1. [リモートリポジトリを clone する](https://github.com/yochiyochirb/meetups/wiki/clone-a-repository)
