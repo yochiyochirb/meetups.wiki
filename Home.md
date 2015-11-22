@@ -38,7 +38,7 @@
 
 ## Git & Github FAQ
 * [`git fetch` と `git pull` はどう違う?](difference-between-fetch-and-pull)
-- [自己紹介 PR 時のよくある修正内容](frequetly-questions-and-answers-about-self-introduction)
+- [自己紹介 PR 時のよくある修正内容](frequetly-asked-questions-about-self-introduction)
 
 
 # Rules of Yochiyochi.rb
