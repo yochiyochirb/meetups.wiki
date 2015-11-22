@@ -113,7 +113,7 @@ Git はリモートリポジトリを上記のように clone した時点から
 確認のために、ブラウザから Github のリモートリポジトリのトップページにアクセスしてみましょう。
 
 
-![add10](https://cloud.githubusercontent.com/assets/1979779/3762365/209bf8de-1896-11e4-94c6-bac9ddef6101.png)
+![branch](https://cloud.githubusercontent.com/assets/1979779/11325758/72f97f66-9199-11e5-9204-fafa4c74e4eb.png)
 
 このように、"Your recently pushed branches" の表示(赤い四角で囲った部分)が出ていたら、成功です!
 
