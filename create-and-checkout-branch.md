@@ -14,7 +14,7 @@ git branch
 
 以下の例では、`add-yucao24hours-30th` と `master` の2つのブランチが存在している状態であることが確認できますが、特にブランチを作ったりしていなければ `master` だけが表示されます。
 
-![create1](https://cloud.githubusercontent.com/assets/1979779/3762238/ab4fbd5a-1894-11e4-9346-064e068130aa.png)
+![branch1](https://cloud.githubusercontent.com/assets/1979779/11325863/b49f085c-919c-11e5-88b2-d6fa21e700e8.png)
 
 左側にアスタリスク(*)がついているのが、現在使用しているブランチ名です。
 
@@ -39,15 +39,15 @@ git branch <ブランチ名>
 
 どんなブランチ名をつけるかはチームによってさまざまですが、よちよち.rb では **そのブランチ上でどんな作業をするのか** をあらわすものにしてください。（特定のミートアップに備えて更新する場合であれば、`for-11th-meetup`などの文言を含めて、あとから見てもわかりやすくなるようにしてください。）
 
-ここでは、のっち という人のプロフィールが書かれたファイルを新規追加するので、`add-profile-about-nocchi`としました。
+ここでは、のっち という人のプロフィールが書かれたファイルを第97回に備えて新規追加するので、`add-nocchi-profile-for-97th`としました。
 
-![create3](https://cloud.githubusercontent.com/assets/1979779/3762237/ab4af0c2-1894-11e4-829f-9b1aecd144bb.png)
+![branch2](https://cloud.githubusercontent.com/assets/1979779/11325864/b4a7d3ce-919c-11e5-8430-92cc37e31afb.png)
 
 正常に処理が行われると、特にメッセージなどは出ないまま終了します。
 
 確認のために、1.で使用した`git branch`を実行してみると、
 
-![create4](https://cloud.githubusercontent.com/assets/1979779/3762236/ab49f64a-1894-11e4-946e-9ec7490904df.png)
+![branch3](https://cloud.githubusercontent.com/assets/1979779/11325865/b4b55e04-919c-11e5-9e85-39f75ee4bc1e.png)
 
 やった-!! ちゃんとブランチが作成できたことがわかります(赤い四角で囲われた部分)。
 
@@ -63,9 +63,9 @@ git checkout <使用するブランチ名>
 
 以下では、先ほど作った`add-profile-about-nocchi`ブランチに切り替えています。
 
-![create5](https://cloud.githubusercontent.com/assets/1979779/3762235/ab207d6a-1894-11e4-8156-dc3ac220e66a.png)
+![branch4](https://cloud.githubusercontent.com/assets/1979779/11325866/b4bdcb16-919c-11e5-99f4-9f64ae8fe47c.png)
 
-正常に切り替えられたので、`Switched to branch 'add-profile-about-nocchi'` というメッセージが表示されました。
+正常に切り替えられたので、`Switched to branch 'add-nocchi-profile-for-97th'` というメッセージが表示されました。
 
 さあ、実際に作業をしてみましょう。
 
