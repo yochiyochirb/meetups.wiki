@@ -18,18 +18,18 @@
 ではまず、自己紹介ファイルを新規作成しましょう。
 ここでは`nocchi.md`という空のファイルを作りました。
 
-![add1](https://cloud.githubusercontent.com/assets/1979779/3762364/1d6cce22-1896-11e4-918c-93dd6cca8c42.png)
+![1](https://cloud.githubusercontent.com/assets/1979779/11325961/47eebb82-919f-11e5-8ba8-36589caab53b.png)
 
 それをエディタで開いて、内容を記入しましょう。もちろん保存もお忘れなく。
 
-![add2](https://cloud.githubusercontent.com/assets/1979779/3762359/1bbb2a06-1896-11e4-8261-6fc56960b8cd.png)
+![2](https://cloud.githubusercontent.com/assets/1979779/11325962/481c3102-919f-11e5-89e7-b1da0842dc80.png)
 
 ## 2. 追跡を開始する
 新しく作ったファイルは、まだ Git に追跡対象として見なされていないため、いくら変更をしてもその履歴は追えないままです。
 
 [作業ブランチをつくる | yochiyochirb/meetups Wiki](https://github.com/yochiyochirb/meetups/wiki/create-and-checkout-branch) で学んだ `git status` コマンドで、リポジトリ内の現在の状態を確認してもわかるとおり、
 
-![add3](https://cloud.githubusercontent.com/assets/1979779/3762362/1c0c7eec-1896-11e4-924f-52a69113d45f.png)
+![3](https://cloud.githubusercontent.com/assets/1979779/11325963/482b0a1a-919f-11e5-8120-7ced29c2e931.png)
 
 "untracked files", 追跡されていないファイル として表示されています。
 
@@ -39,11 +39,11 @@
 git add <追跡開始したい箇所を含むファイル名 or ディレクトリ名>
 ```
 
-![add4](https://cloud.githubusercontent.com/assets/1979779/3762363/1c13d64c-1896-11e4-87bc-3f8f478ba945.png)
+![4](https://cloud.githubusercontent.com/assets/1979779/11325964/482db3a0-919f-11e5-9d4c-a07f3fecdfd8.png)
 
 ここで `git status` を実行してみると
 
-![add5](https://cloud.githubusercontent.com/assets/1979779/3762361/1c0c2ce4-1896-11e4-84f8-42e936d26cef.png)
+![5](https://cloud.githubusercontent.com/assets/1979779/11325966/48339770-919f-11e5-9341-148f134f0306.png)
 
 "new file", 新しく追跡開始するファイル として登録されました。
 
@@ -72,7 +72,7 @@ git commit -m 'コミットメッセージ'
 
 `git commit`に`-m` オプションを指定すると、わざわざエディタを起動させずにワンライナーでコミットメッセージを入力できて便利なので、ここではその方法をとりました。
 
-![add6](https://cloud.githubusercontent.com/assets/1979779/3762360/1be9ad2c-1896-11e4-8fb4-3f304dda2ba9.png)
+![6](https://cloud.githubusercontent.com/assets/1979779/11325965/483306c0-919f-11e5-95f1-21da300c9add.png)
 
 **コミットメッセージ** は、`git log`コマンドで履歴を見る際などに表示されます。「そのコミットでは結果としてどんなことを実現したか」がわかる簡潔なコメントを書くのがよいでしょう。
 
