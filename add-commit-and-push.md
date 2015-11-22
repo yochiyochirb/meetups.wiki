@@ -29,7 +29,7 @@
 
 [作業ブランチをつくる | yochiyochirb/meetups Wiki](https://github.com/yochiyochirb/meetups/wiki/create-and-checkout-branch) で学んだ `git status` コマンドで、リポジトリ内の現在の状態を確認してもわかるとおり、
 
-![3](https://cloud.githubusercontent.com/assets/1979779/11325963/482b0a1a-919f-11e5-8120-7ced29c2e931.png)
+![untracked](https://cloud.githubusercontent.com/assets/1979779/11325988/f48cb43e-919f-11e5-9ef7-b218d9db38ca.png)
 
 "untracked files", 追跡されていないファイル として表示されています。
 
@@ -39,7 +39,7 @@
 git add <追跡開始したい箇所を含むファイル名 or ディレクトリ名>
 ```
 
-![4](https://cloud.githubusercontent.com/assets/1979779/11325964/482db3a0-919f-11e5-9d4c-a07f3fecdfd8.png)
+![3](https://cloud.githubusercontent.com/assets/1979779/11325963/482b0a1a-919f-11e5-8120-7ced29c2e931.png)
 
 ここで `git status` を実行してみると
 
