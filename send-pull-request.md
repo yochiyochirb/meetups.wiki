@@ -39,7 +39,7 @@ Pull request(以下、PR と書きます) は主に複数人で開発をして�
 
 PR を作成します。PR には、**タイトル**と**コメント**をつけることができます。
 
-![send5](https://cloud.githubusercontent.com/assets/1979779/3763845/e329c662-18a8-11e4-81f8-3585c0e9d330.png)
+![pr1](https://cloud.githubusercontent.com/assets/1979779/11326114/adef6d4c-91a3-11e5-844e-671de75a97ab.png)
 
 ### タイトル
 デフォルトでは、タイトル欄にはブランチ名がそのまま入力されています。
@@ -51,13 +51,13 @@ PR を作成します。PR には、**タイトル**と**コメント**をつけ
 
 タイトルもコメントも、「見ず知らずの人に、この PR でやりたいことを1から説明する」ような状況を意識してつけるといいと思います。
 
-![send6](https://cloud.githubusercontent.com/assets/1979779/3763846/e33172ae-18a8-11e4-9551-98df7912161f.png)
+![pr2](https://cloud.githubusercontent.com/assets/1979779/11326115/adf31b2c-91a3-11e5-9bd6-8d87b752f0b9.png)
 
 すべて準備完了になったら、いよいよ送信です。右下の "Send pull request" ボタンを押しましょう。
 
 送信完了すると、今作った PR のトップ画面が開いた状態になります。
 
-![send7](https://cloud.githubusercontent.com/assets/1979779/3763842/e29fd132-18a8-11e4-8aa1-29a067021ae3.png)
+![pr3](https://cloud.githubusercontent.com/assets/1979779/11326123/d7c9b2c6-91a3-11e5-8902-72826dee7d59.png)
 
 ## 3. マージできる状態になるまで修正する
 
