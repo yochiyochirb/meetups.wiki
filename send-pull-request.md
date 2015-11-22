@@ -19,7 +19,7 @@ Pull request(以下、PR と書きます) は主に複数人で開発をして�
 ## 1. 'Compare & pull request' ボタンを押す
 新しく作ったブランチを push したばかりの状態でブラウザから Github のリモートリポジトリのトップ画面へ行くと、"Your recently pushed branches" という表示が出ています(赤い四角で囲った部分)。
 
-![branch](https://cloud.githubusercontent.com/assets/1979779/11325758/72f97f66-9199-11e5-9204-fafa4c74e4eb.png)
+![branch](https://cloud.githubusercontent.com/assets/1979779/11326076/13ceb8d0-91a3-11e5-8105-a77bd3efd1e3.png)
 
 この右端にある "Compare & pull request" ボタンを押すことで、PR を作成する画面が開かれます。(これを押しただけではまだ PR は送信されませんのでご安心ください。)
 
@@ -27,7 +27,7 @@ Pull request(以下、PR と書きます) は主に複数人で開発をして�
 
 その場合は、ブランチ一覧のプルダウンから PR を送るのに使いたいブランチ(すなわち、今まで変更を加えてきたブランチ)を選び、選択したブランチが表示されている状態にして、
 
-![branch](https://cloud.githubusercontent.com/assets/1979779/11326049/2ea18dd2-91a2-11e5-9266-e5a46042bd2e.png)
+![pullldown](https://cloud.githubusercontent.com/assets/1979779/11326056/b3498e18-91a2-11e5-8280-8d5bf34feaf8.png)
 
 `New Pull Request` ボタン(矢印の部分)を押します。
 
