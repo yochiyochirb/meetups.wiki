@@ -32,7 +32,7 @@
  * `git commit`
  * `git push`
 
-4. [プルリクエスト(Pull request)を送る](https://github.com/yochiyochirb/meetups/wiki/send-pull-request)
+4. [プルリクエスト(Pull request)を作成する](https://github.com/yochiyochirb/meetups/wiki/create-pull-request)
 
 5. [プルリクエスト(Pull request)をマージする](https://github.com/yochiyochirb/meetups/wiki/merge-pull-request)
 
