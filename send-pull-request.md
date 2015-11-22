@@ -27,19 +27,13 @@ Pull request(以下、PR と書きます) は主に複数人で開発をして�
 
 その場合は、ブランチ一覧のプルダウンから PR を送るのに使いたいブランチ(すなわち、今まで変更を加えてきたブランチ)を選び、選択したブランチが表示されている状態にして、
 
-![send2](https://cloud.githubusercontent.com/assets/1979779/3763840/dfde7eda-18a8-11e4-8946-f16c97810bdb.png)
+![branch](https://cloud.githubusercontent.com/assets/1979779/11326049/2ea18dd2-91a2-11e5-9266-e5a46042bd2e.png)
 
-左側の緑色のボタン(矢印の部分)を押します。
+`New Pull Request` ボタン(矢印の部分)を押します。
 
-![send3](https://cloud.githubusercontent.com/assets/1979779/3763844/e2cbf9c4-18a8-11e4-985c-eb30de06e952.png)
+![change_branch](https://cloud.githubusercontent.com/assets/1979779/11326050/2ecf8494-91a2-11e5-858a-6e3a843ead15.png)
 
-すると、そのブランチと マージ先となるブランチ(デフォルトでは master になっていますのでそのままで OK) との間の差分を表示してくれます。
-
-今回はここでは何も変更せず、'Create pull request' ボタンを押します。
-
-![send4](https://cloud.githubusercontent.com/assets/1979779/3763843/e2adf802-18a8-11e4-9850-ff2791764ab6.png)
-
-これで、PR を作成する画面が開かれます。
+すると、そのブランチをもとにして Pull Request を新規作成する画面が表示されます。
 
 ## 2. PR を作成する
 
