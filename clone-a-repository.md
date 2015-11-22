@@ -10,8 +10,7 @@
 
 # やってみよう
 ## 1. リポジトリの URL をコピーして持ってくる
-![clone-a-repository1](https://cloud.githubusercontent.com/assets/1979779/3762036/5c7f415c-1892-11e4-9375-d95f93495c91.png)
-
+![clone](https://cloud.githubusercontent.com/assets/1979779/11325681/2c56a1ee-9197-11e5-8c23-077e1a2a565b.png)
 
 ブラウザで、 clone したいリポジトリのトップ画面へアクセスします。
 画面右下（画像内の赤い丸印の部分）に、clone する際に使う そのリポジトリの URL が記載されているので、コピーします。
