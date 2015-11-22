@@ -53,7 +53,7 @@ PR を作成します。PR には、**タイトル**と**コメント**をつけ
 
 ![pr2](https://cloud.githubusercontent.com/assets/1979779/11326115/adf31b2c-91a3-11e5-9bd6-8d87b752f0b9.png)
 
-すべて準備完了になったら、いよいよ送信です。右下の "Send pull request" ボタンを押しましょう。
+すべて準備完了になったら、いよいよ送信です。右下の "Create pull request" ボタンを押しましょう。
 
 送信完了すると、今作った PR のトップ画面が開いた状態になります。
 
