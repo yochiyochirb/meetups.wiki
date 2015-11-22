@@ -70,7 +70,7 @@ git commit -m 'コミットメッセージ'
 
 `git commit` と実行すると、エディタが自動的に起動してコミットメッセージを入力する状態になります。
 
-`git commit`に`-m` オプションを指定すると、わざわざエディタを起動させずにワンライナーでコミットメッセージを入力できて便利なので、ここではその方法をとりました。
+`git commit` に `-m` オプションを指定すると、わざわざエディタを起動させずにワンライナーでコミットメッセージを入力できて便利なので、ここではその方法をとりました。
 
 ![6](https://cloud.githubusercontent.com/assets/1979779/11325965/483306c0-919f-11e5-95f1-21da300c9add.png)
 
@@ -83,11 +83,11 @@ git commit -m 'コミットメッセージ'
 
 シェルコマンドの `cp` を使用すれば簡単にコピーできます。
 
-![cp](https://cloud.githubusercontent.com/assets/1979779/3761444/5688bb6e-188a-11e4-8ae4-446c05befba5.png)
+![cp](https://cloud.githubusercontent.com/assets/1979779/11326013/8f156fe6-91a0-11e5-8ca9-55eefecae172.png)
 
 確認のためにここで `git status` をしてみると、
 
-![cp_complete](https://cloud.githubusercontent.com/assets/1979779/3761490/ff284ac8-188a-11e4-99f0-4c52dcb4c6cc.png)
+![cp_complete](https://cloud.githubusercontent.com/assets/1979779/11326014/8f1bb9a0-91a0-11e5-904c-b164a89653da.png)
 
 となっており、新規作成されたファイルがまだ Git に追跡されていないことを表しています。
 
@@ -106,14 +106,13 @@ Git はリモートリポジトリを上記のように clone した時点から
 
 `アップロードしたいブランチ名` はすなわち 今まで使ってきたブランチのことですので、ここでは`add-profile-about-nocchi`としています。
 
-![add9](https://cloud.githubusercontent.com/assets/1979779/3762366/209f6e06-1896-11e4-8005-4b275d05bea9.png)
+![7](https://cloud.githubusercontent.com/assets/1979779/11326019/dd676e10-91a0-11e5-8157-784fd8fdca12.png)
 
 実行すると、数行の経過メッセージが表示されたのちに完了します。
 
 確認のために、ブラウザから Github のリモートリポジトリのトップページにアクセスしてみましょう。
 
-
-![branch](https://cloud.githubusercontent.com/assets/1979779/11325758/72f97f66-9199-11e5-9204-fafa4c74e4eb.png)
+![push_complete](https://cloud.githubusercontent.com/assets/1979779/11326024/1924f508-91a1-11e5-85d4-861c98a2102b.png)
 
 このように、"Your recently pushed branches" の表示(赤い四角で囲った部分)が出ていたら、成功です!
 
