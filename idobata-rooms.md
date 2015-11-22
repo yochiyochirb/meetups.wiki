@@ -23,13 +23,17 @@
 - [Hubot](https://idobata.io/organizations/yochiyochirb/rooms/hubot/join_request/a7ced22c-96ab-419e-8bfe-063f311e7991)
 - [Atom](https://idobata.io/organizations/yochiyochirb/rooms/atom/join_request/fecb9d17-3ecc-4ec1-b37a-5451c6942fe9)
 - [Vim](https://idobata.io/organizations/yochiyochirb/rooms/vim/join_request/5c175f42-bd42-49c2-a6fe-fc9bff024051)
+- [emacs](https://idobata.io/organizations/yochiyochirb/rooms/emacs/join_request/ae530867-bc9b-41ad-ae66-31b59b773823)
+- [nano](https://idobata.io/organizations/yochiyochirb/rooms/nano/join_request/709d1aac-5298-4cbe-9a67-80bea744c142)
 - [SublimeText](https://idobata.io/organizations/yochiyochirb/rooms/SublimeText/join_request/6c4a7ca1-b772-47da-aa0c-23f696fc1238)
 - [database](https://idobata.io/organizations/yochiyochirb/rooms/database/join_request/431fd446-bfbe-41b0-b5c5-ee0b38dc255f)
 - [design](https://idobata.io/organizations/yochiyochirb/rooms/design/join_request/eb16262b-ed66-4ae3-b00e-f4e89effd538)
+- [JavaScript](https://idobata.io/organizations/yochiyochirb/rooms/JavaScript/join_request/907ab4d1-88c8-4cfe-8536-0c89c59429b5)
 
 ### スキルアップ
 - [mokumoku](https://idobata.io/organizations/yochiyochirb/rooms/mokumoku/join_request/dfb7dbab-9308-447d-aa8d-bea6771a98a6)
 - [English](https://idobata.io/organizations/yochiyochirb/rooms/English/join_request/eae2828f-45ef-4e08-b31f-3c5b56d42d39)
+- [english_lounge](https://idobata.io/organizations/yochiyochirb/rooms/english_lounge/join_request/d13aa179-38a9-4175-a481-725ccfc55321)
 - [silver](https://idobata.io/organizations/yochiyochirb/rooms/silver/join_request/baddd7b7-836b-4536-ab67-6be7acc3fd3e) : Ruby 認定試験技術者 Silver みんなで合格しよう会
 
 ### 趣味
@@ -41,3 +45,5 @@
 - [music](https://idobata.io/organizations/yochiyochirb/rooms/music/join_request/15089b8f-65fd-429d-8c60-9aa02ad27bec)
 - [shiritori（しりとり）](https://idobata.io/organizations/yochiyochirb/rooms/shiritori/join_request/b97b40d9-d54a-4db2-af87-0ead45cc717e)
 - [game](https://idobata.io/organizations/yochiyochirb/rooms/game/join_request/f0f03085-d875-4cda-bba6-acbee4fbd7f7)
+- [game_digital](https://idobata.io/organizations/yochiyochirb/rooms/game_digital/join_request/2cf0736f-268a-45c2-9379-84c0cbf7b161)
+- [training](https://idobata.io/organizations/yochiyochirb/rooms/training/join_request/907b02f9-3869-453a-8671-ae09e692ed6e)
