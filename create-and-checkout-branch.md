@@ -81,6 +81,7 @@ git checkout -b <ブランチ名>
 `git checkout` コマンドに `-b` (branch の頭文字の b です)という **オプション** を指定して実行すると、この1つのコマンドだけで「<ブランチ名>というブランチを新しく作ってそこに移動する」という動作を実現することができます。
 
 [:bow: こちらのマニュアルをよりよくするためのアンケートにご協力いただけませんか？ :bow: ](http://goo.gl/forms/BqCaOHE2OJ)
+
 [次の手順のページへ→](https://github.com/yochiyochirb/meetups/wiki/add-commit-and-push)
 
 [←前の手順のページへ](https://github.com/yochiyochirb/meetups/wiki/clone-a-repository)
