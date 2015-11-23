@@ -29,7 +29,7 @@ Pull request(以下、PR と書きます) は主に複数人で開発をして�
 
 ![pullldown](https://cloud.githubusercontent.com/assets/1979779/11326056/b3498e18-91a2-11e5-8280-8d5bf34feaf8.png)
 
-`New Pull Request` ボタン(矢印の部分)を押します。
+`New pull request` ボタン(矢印の部分)を押します。
 
 ![change_branch](https://cloud.githubusercontent.com/assets/1979779/11326050/2ecf8494-91a2-11e5-858a-6e3a843ead15.png)
 
