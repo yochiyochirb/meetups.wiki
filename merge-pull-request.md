@@ -11,24 +11,24 @@
 
 PR のトップ画面右下にある 'Merge pull request' ボタン(赤い矢印で示した部分)を押します。
 
-![merge1](https://cloud.githubusercontent.com/assets/1979779/3764445/4906734c-18b1-11e4-9da4-786518a50972.png)
+![1](https://cloud.githubusercontent.com/assets/1979779/11344455/c634bcc0-9254-11e5-898b-0856c867c70a.png)
 
 すると PR をマージするためのコメント欄(赤い四角で囲った部分)が開かれます。(これを押しただけではまだ PR はマージされませんのでご安心ください。)
 
-![merge2](https://cloud.githubusercontent.com/assets/1979779/3764447/490c9eca-18b1-11e4-965d-597791b2f3ab.png)
+![2](https://cloud.githubusercontent.com/assets/1979779/11344456/c63dd8c8-9254-11e5-9381-0e96d80e360d.png)
 
 出てきたコメント欄には、デフォルトでは PR のタイトルがそのまま入力されています。よちよち.rb においては、特に必要がなければ、この欄は変更しなくても問題ありません。
 
 ## 2. マージする
 'Confirm merge' ボタン(赤い矢印で示した部分)を押して、マージしましょう。
 
-![merge3](https://cloud.githubusercontent.com/assets/1979779/3764446/490a1132-18b1-11e4-97d0-dabcbe9f9b6a.png)
+![2 2](https://cloud.githubusercontent.com/assets/1979779/11344457/c6640f0c-9254-11e5-8c42-c30ddacb330c.png)
 
 正常にマージが完了すると、PR は自動的に close されます。
 
 リモートブランチは ふつうは再利用するようなものではないので、PR の close 後に出てくる 'Delete branch' ボタン(赤い矢印で示した部分)を押して、ただちに削除してしまいましょう。
 
-![merge4](https://cloud.githubusercontent.com/assets/1979779/3764449/491ab2da-18b1-11e4-91fd-24c269c01bc2.png)
+![3](https://cloud.githubusercontent.com/assets/1979779/11344458/c66d5378-9254-11e5-9954-e7a23e297d35.png)
 
 以下のとおり、無事にリモートブランチが削除できました。
 
