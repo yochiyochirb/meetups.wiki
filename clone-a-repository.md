@@ -66,7 +66,7 @@ HTTPS というプロトコルは普通のインターネット環境であれ�
 
 思う存分いじり倒してみましょう。
 
-[:bow: よちよち.rb GitHub マニュアルをよりよくするためのアンケートにご協力いただけませんか？ :bow: ](http://goo.gl/forms/BqCaOHE2OJ)
+[:bow: こちらのマニュアルをよりよくするためのアンケートにご協力いただけませんか？ :bow: ](http://goo.gl/forms/BqCaOHE2OJ)
 
 [次の手順のページへ→](https://github.com/yochiyochirb/meetups/wiki/create-and-checkout-branch)
 
