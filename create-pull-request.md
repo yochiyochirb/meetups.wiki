@@ -73,6 +73,7 @@ PR を作成します。PR には、**タイトル**と**コメント**をつけ
 
 さあ、マージまであと少しです。
 
+[:bow: こちらのマニュアルをよりよくするためのアンケートにご協力いただけませんか？ :bow: ](http://goo.gl/forms/BqCaOHE2OJ)
 
 [次の手順のページへ→](https://github.com/yochiyochirb/meetups/wiki/merge-pull-request)
 
