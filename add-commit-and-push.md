@@ -120,6 +120,8 @@ Git はリモートリポジトリを上記のように clone した時点から
 
 その場合は、ブランチ一覧のプルダウンを押して 今回 push したブランチ名が一覧に入っていることを確認してください。
 
+[:bow: こちらのマニュアルをよりよくするためのアンケートにご協力いただけませんか？ :bow: ](http://goo.gl/forms/BqCaOHE2OJ)
+
 [次の手順のページへ→](https://github.com/yochiyochirb/meetups/wiki/send-pull-request)
 
 [←前の手順のページへ](https://github.com/yochiyochirb/meetups/wiki/create-and-checkout-branch)
