@@ -32,7 +32,7 @@ PR のトップ画面右下にある 'Merge pull request' ボタン(赤い矢印
 
 以下のとおり、無事にリモートブランチが削除できました。
 
-![merge5](https://cloud.githubusercontent.com/assets/1979779/3764448/490faa0c-18b1-11e4-9741-93e94260ebca.png)
+![4](https://cloud.githubusercontent.com/assets/1979779/11344710/35a0915a-9256-11e5-8512-2deaded78131.png)
 
 おめでとうございます!! これで、あなたは見事に master の歴史に名を残せたのです。
 
