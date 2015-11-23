@@ -38,4 +38,6 @@ PR のトップ画面右下にある `Merge pull request` ボタン(赤い矢印
 
 長らくの作業、お疲れ様でした!
 
+[:bow: こちらのマニュアルをよりよくするためのアンケートにご協力いただけませんか？ :bow: ](http://goo.gl/forms/BqCaOHE2OJ)
+
 [←前の手順のページへ](https://github.com/yochiyochirb/meetups/wiki/send-pull-request)
