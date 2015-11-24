@@ -27,7 +27,7 @@
 
 よちよち.rb の idobata などでもそういった議論がされたことが幾度かあるので、ご覧いただくのもいいかもしれません。
 
-[yochiyochirb/Git](https://idobata.io/organizations/yochiyochirb/rooms/Git/join_request/ffeb9da3-79f2-40f8-aadf-bac24cb32065)（ここのルームの search フォームで `コミット` というワードで検索するといろいろ出てきます）
+:bulb: 参考： [yochiyochirb/Git](https://idobata.io/organizations/yochiyochirb/rooms/Git/join_request/ffeb9da3-79f2-40f8-aadf-bac24cb32065)（ここのルームの search フォームで `コミット` というワードで検索するといろいろ出てきます）
 
 ## Gist
 
