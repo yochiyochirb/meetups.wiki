@@ -63,6 +63,7 @@ git pull origin master
 つまり、`git fetch origin` と `git merge origin/master` を一度にできるのです。
 
 ## よちよち.rbにおいてのオペレーション
+
 [create and checkout branch · yochiyochirb/meetups Wiki](https://github.com/yochiyochirb/meetups/wiki/create-and-checkout-branch) の "2. ブランチを最新の状態にする" で、「`git branch <ブランチ名>` で新しいブランチを作る前に、ローカルリポジトリの状態を最新に更新してください」というお願いをしました。
 
 これを `git fetch` と `git merge` で実現するとしたら、`git checkout master` で `master` ブランチに移動してから、
