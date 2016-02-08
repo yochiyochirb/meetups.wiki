@@ -1,7 +1,8 @@
 # Events
-* [Web を支える技術 読書会](https://github.com/yochiyochirb/meetups/wiki/reading-webtechbook)
+* [Web を支える技術 読書会](https://github.com/yochiyochirb/meetups/wiki/reading-webtechbook) => 読了 :tada: 
 * [Advent calendar](https://github.com/yochiyochirb/meetups/wiki/advent-calendar)
 * [LT](https://github.com/yochiyochirb/meetups/wiki/what-lightning-talk-is)
+* [3ステップでしっかり学ぶ JavaScript入門 読書会](http://www.amazon.co.jp/dp/4774142786) => 読了 :tada: 
 * [徳丸本 読書会](https://github.com/yochiyochirb/meetups/wiki/dokushokai-tokumarubon)
 
 # Idobata
