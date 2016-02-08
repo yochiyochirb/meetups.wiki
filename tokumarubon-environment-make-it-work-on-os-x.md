@@ -22,7 +22,7 @@ VirtualBox がインストールされていない人は、[ダウンロード�
 
 ### 実習用の VM
 
-idobata の情報を元に実習用の VM を入手し、任意の場所 (デフォルトの `~/VirtualBox VMs` が無難) に展開してください。展開した後、VirtualBox を起動して `wasbook.vbox` ファイルをダブルクリックすると、VirtualBox マネージャーに `wasbook` という VM が登録されます。ネットワークの構成でエラーになる可能性があるので、まだこの時点では起動しないでください。
+idobata の情報を元に実習用の VM を入手し、任意の場所 (デフォルトでは VirutalBox の仮想マシンは `~/VirtualBox VMs` に保存されるので、そのフォルダに保存するのが無難です。フォルダがまだ作られていなければ作成してください) に展開してください。展開した後、VirtualBox を起動して `wasbook.vbox` ファイルをダブルクリックすると、VirtualBox マネージャーに `wasbook` という VM が登録されます。ネットワークの構成でエラーになる可能性があるので、まだこの時点では起動しないでください。
 
 ### Host-only network のセットアップ
 
@@ -142,7 +142,7 @@ Fiddler 用にデスクトップ Linux VM を用意しました。[Linux Mint 17
 - User: wasbook
 - Password: wasbook
 
-Host-only Network の IP アドレスは `192.168.56.89` で固定です。
+Host-only Network の IP アドレスは `192.168.56.12` で固定です。
 
 ### Fiddler の起動
 
