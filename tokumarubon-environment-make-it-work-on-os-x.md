@@ -22,7 +22,11 @@ VirtualBox がインストールされていない人は、[ダウンロード�
 
 ### 実習用の VM
 
-idobata の description にある情報を元に実習用の VM を入手し、任意の場所 (デフォルトでは VirutalBox の仮想マシンは `~/VirtualBox VMs` に保存されるので、そのフォルダに保存するのが無難です。フォルダがまだ作られていなければ作成してください) に展開してください。展開した後、VirtualBox を起動して `wasbook.vbox` ファイルをダブルクリックすると、VirtualBox マネージャーに `wasbook` という VM が登録されます。ネットワークの構成でエラーになる可能性があるので、まだこの時点では起動しないでください。
+idobata の description にある情報を元に実習用の VM を入手し、任意の場所 (デフォルトでは VirutalBox の仮想マシンは `~/VirtualBox VMs` に保存されるので、そのフォルダに保存するのが無難です。フォルダがまだ作られていなければ作成してください) に展開してください。
+
+![directory](https://cloud.githubusercontent.com/assets/1979779/12920682/e4b7d306-cf8c-11e5-8dda-503cd5be327e.png)
+
+展開した後、VirtualBox を起動して `wasbook.vbox` ファイルをダブルクリックすると、VirtualBox マネージャーに `wasbook` という VM が登録されます。ネットワークの構成でエラーになる可能性があるので、まだこの時点では起動しないでください。
 
 ### Host-only network のセットアップ
 
