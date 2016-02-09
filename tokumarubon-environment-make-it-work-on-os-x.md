@@ -152,7 +152,7 @@ Host-only Network の IP アドレスは `192.168.56.12` で固定です。
 
 ### Fiddler の起動
 
-デスクトップに `Fiddler` というディレクトリがあるので、その中の `fiddler.exe` を起動してください。
+デスクトップに `Fiddler` というディレクトリがあるので、その中の `Fiddler.exe` を起動してください。
 
 ### Fiddler プロキシの構成
 
