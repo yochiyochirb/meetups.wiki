@@ -1,7 +1,7 @@
 ## About this event
 
 「[体系的に学ぶ 安全なWebアプリケーションの作り方　脆弱性が生まれる原理と対策の実践](http://tatsu-zine.com/books/sbcr-taiketekinimanabu)」という本の読書会です。
-2016/02/11 からスタート予定です。
+2016/02/11 からスタートしています。
 
 ### OS X で実習環境を使うには？
 
