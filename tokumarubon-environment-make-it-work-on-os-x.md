@@ -170,6 +170,7 @@ Menu の「終了」からシャットダウンしてください。
 - キーボードレイアウトを英語キーボードに設定しているので、日本語キーボードの場合は「Menu」=>「コントロールセンター」=>「キーボード」からレイアウトを変更してください
 - 日本語入力をしたい場合は `ctrl + space` で Mozc (Google 日本語入力の OSS 版) に切り替えることができます
 - Fiddler で Response が文字化けのようになっているときは「Response is encoded and may need to be decoded before inspection. Click here to transform.」と書かれたところをクリックするとデコードできるようです
+- Fiddler で Tools メニューの「Text Encode/Decode」を選択しろ、と指示があった場合、そのメニューはないですが「TextWizard」を選択すれば OK です
 
 ### 既知の問題
 
