@@ -169,6 +169,7 @@ Menu の「終了」からシャットダウンしてください。
 - フルスクリーンの方が使いやすいと思います。`cmd + F` でフルスクリーンをトグルします
 - キーボードレイアウトを英語キーボードに設定しているので、日本語キーボードの場合は「Menu」=>「コントロールセンター」=>「キーボード」からレイアウトを変更してください
 - 日本語入力をしたい場合は `ctrl + space` で Mozc (Google 日本語入力の OSS 版) に切り替えることができます
+- Fiddler で Response が文字化けのようになっているときは「Response is encoded and may need to be decoded before inspection. Click here to transform.」と書かれたところをクリックするとデコードできるようです
 
 ### 既知の問題
 
