@@ -34,6 +34,8 @@ idobata の description にある情報を元に実習用の VM を入手し、�
 
 __注意: すでに VirtualBox を利用して Host-only network を構成している場合などは、ここに記載の手順を実行して `vboxnet0` をいじることで既存の VirtualBox ネットワーク構成が壊れる可能性があります。それを避けるには、新たに Host-only Network を追加して仮想マシン側で設定を合わせる必要があります。よくわからない場合は idobata で質問してください。__
 
+[ネットワークのイメージ](https://idobata.s3.amazonaws.com/uploads/attachment/image/375492/94975993-ad9f-4d48-bbdc-3aacdbc2568b/image.jpeg)
+
 以下の手順で `vboxnet0` を構成します。
 
 1. メニューの「VirtualBox」=>「環境設定」=>「ネットワーク」=>「ホストオンリーネットワーク」
