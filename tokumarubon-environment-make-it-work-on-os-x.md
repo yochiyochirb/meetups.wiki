@@ -171,6 +171,7 @@ Menu の「終了」からシャットダウンしてください。
 - 日本語入力をしたい場合は `ctrl + space` で Mozc (Google 日本語入力の OSS 版) に切り替えることができます
 - Fiddler で Response が文字化けのようになっているときは「Response is encoded and may need to be decoded before inspection. Click here to transform.」と書かれたところをクリックするとデコードできるようです
 - Fiddler で Tools メニューの「Text Encode/Decode」を選択しろ、と指示があった場合、そのメニューはないですが「TextWizard」を選択すれば OK です
+- [Host Only Networkの補足](https://github.com/yochiyochirb/meetups/wiki/tokumarubon-environment-make-it-work-on-os-x)
 
 ### 既知の問題
 
