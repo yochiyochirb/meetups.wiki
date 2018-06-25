@@ -14,7 +14,7 @@
 どなたでも自由に編集できますので、追加したい内容がありましたらいつでも書いてください :smiley: 有用な情報を後世にのこしましょう！！
 
 - [よちよチストが選んだ、 Ruby の勉強にオススメな書籍 n 選](https://github.com/yochiyochirb/meetups/wiki/books-to-learn-ruby)
-- [よちよチストが選んだ、 Ruby On Rails の勉強にオススメな書籍 n 選](https://github.com/yochiyochirb/meetups/wiki/books-to-learn-rails)
+- [よちよチストが選んだ、 Ruby on Rails の勉強にオススメな書籍 n 選](https://github.com/yochiyochirb/meetups/wiki/books-to-learn-rails)
 
 # Manuals
 
